@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manajemen Data Buku (jQuery)</title>
+
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Manajemen Data Buku - 1237050126</h1>
+
+      <h2>Formulir Buku</h2>
+      <form id="form-buku">
+        <input type="hidden" id="book-id" />
+
+        <div class="form-group">
+          <label for="book-title">Judul Buku</label>
+          <input
+            type="text"
+            id="book-title"
+            placeholder="Masukkan judul buku"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="book-author">Penulis</label>
+          <input
+            type="text"
+            id="book-author"
+            placeholder="Masukkan nama penulis"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="book-year">Tahun Terbit</label>
+          <input
+            type="number"
+            id="book-year"
+            placeholder="Masukkan tahun terbit"
+            required
+          />
+        </div>
+
+        <div>
+          <button type="button" id="btn-add" class="btn btn-primary">
+            Tambah Buku
+          </button>
+          <button type="button" id="btn-update" class="btn btn-success hide">
+            Update Buku
+          </button>
+          <button type="button" id="btn-cancel" class="btn btn-danger hide">
+            Batal
+          </button>
+        </div>
+      </form>
+
+      <h2>Daftar Buku</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Judul</th>
+            <th>Penulis</th>
+            <th>Tahun</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="book-list"></tbody>
+      </table>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
